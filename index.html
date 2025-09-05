@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tahir Hameed - Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <button id="sidebarToggle" aria-label="Toggle sidebar" onclick="elementToggleFunc('sidebar')">☰</button>
+        <h1 class="site-title">Tahir Hameed</h1>
+        <nav class="top-nav" aria-label="Primary navigation">
+            <a href="#about">About</a>
+            <a href="#resume">Resume</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<aside id="sidebar" class="sidebar" aria-hidden="true">
+    <img src="./mypic.png" alt="Tahir Hameed" class="avatar sidebar-avatar">
+    <h2>Tahir Hameed</h2>
+    <div class="role">Frontend Developer</div>
+    <p class="contact-small">Lahore, Pakistan • <a href="mailto:tahirbhi21@gmail.com">tahirbhi21@gmail.com</a></p>
+    <div class="socials">
+        <a href="https://linkedin.com/in/tahir-hameed" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/TahirHameed106" target="_blank" rel="noopener">GitHub</a>
+    </div>
+</aside>
+
+<main class="content">
+    <section class="hero" id="home">
+        <div class="hero-inner">
+            <img src="./mypic.png" alt="Tahir Hameed" class="hero-avatar">
+            <div class="hero-copy">
+                <h2>Hi, I'm Tahir Hameed</h2>
+                <p class="lead">Frontend Developer & Designer focused on building accessible, fast, and beautiful web experiences. I turn ideas into pixel-perfect, production-ready sites and apps using modern JavaScript, React, and thoughtful design.</p>
+                <p class="hero-ctas">
+                    <a class="btn-download" href="./assets/files/resume.pdf" download="Tahir_Hameed_Resume.pdf">Download Resume</a>
+                    <a class="btn-contact" href="#contact">Get in touch</a>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="technologies" class="technologies">
+        <h2>Technologies</h2>
+        <p class="tech-lead">Technologies and tools I use (logos below are taken from the repository root).</p>
+        <div class="tech-grid">
+            <div class="tech-item"><img src="./javascript-js-logo-png_seeklogo-273557.png" alt="JavaScript logo"><span>JavaScript</span></div>
+            <div class="tech-item"><img src="./react-logo-png_seeklogo-273845.png" alt="React logo"><span>React</span></div>
+            <div class="tech-item"><img src="./next-js-logo-png_seeklogo-321806.png" alt="Next.js logo"><span>Next.js</span></div>
+            <div class="tech-item"><img src="./css-3-logo-png_seeklogo-297888.png" alt="CSS logo"><span>CSS</span></div>
+            <div class="tech-item"><img src="./sass-logo-png_seeklogo-273879.png" alt="Sass logo"><span>Sass</span></div>
+            <div class="tech-item"><img src="./git-logo-png_seeklogo-273181.png" alt="Git logo"><span>Git</span></div>
+            <div class="tech-item"><img src="./java-logo-png_seeklogo-158094.png" alt="Java logo"><span>Java</span></div>
+            <div class="tech-item"><img src="./python-logo-png_seeklogo-332789.png" alt="Python logo"><span>Python</span></div>
+            <div class="tech-item"><img src="./c-sharp-c-logo-png_seeklogo-363285.png" alt="C# logo"><span>C#</span></div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>I am a frontend developer with 4+ years of experience crafting web interfaces and small web apps. I specialise in responsive layouts, performance optimisation, and component-driven UI using modern tooling (HTML, CSS, JavaScript, React). I enjoy collaborating with product teams and turning requirements into delightful user experiences.</p>
+        <div class="about-grid">
+            <div>
+                <h3>What I do</h3>
+                <ul>
+                    <li>Design and build responsive, accessible web interfaces</li>
+                    <li>Component-driven UI with React / Next.js</li>
+                    <li>Performance optimisation and progressive enhancement</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Tools</h3>
+                <p>HTML, CSS (Sass), JavaScript, React, Next.js, Git, Figma, Chrome DevTools</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="resume">
+        <h2>Resume</h2>
+
+        <div class="cv-contact">
+            <p>Automatic Zoom<br>
+            Tahir Hameed<br>
+            Karachi, Pakistan<br>
+            <a href="mailto:tahirhameed359@gmail.com">tahirhameed359@gmail.com</a> — 0315-2469747<br>
+            <a href="https://github.com/TahirHameed106" target="_blank" rel="noopener">github.com/TahirHameed106</a> — <a href="https://linkedin.com/in/tahir-hameed" target="_blank" rel="noopener">linkedin.com/in/tahir-hameed</a></p>
+        </div>
+
+        <h3>Objective</h3>
+        <p>Motivated Software Engineering student skilled in OOP, DSA, C#, and Git. Currently expanding expertise in full-
+        stack development through MERN Stack training. Eager to contribute to software projects and gain professional
+        experience in a dynamic internship.</p>
+
+        <h3>Education</h3>
+        <p>Bahria University Karachi Campus — BS Software Engineering<br>
+        Expected Graduation: July 2027 GPA: 3.01 / 4.0</p>
+
+        <p>Saylani Mass IT Training (WMA-17 Batch) — MERN Stack Development<br>
+        Enrolled: 2025 Hands-on experience with MongoDB, Express.js, React.js, Node.js</p>
+
+        <h3>Technical Skills</h3>
+        <p>Languages: C#, JavaScript, HTML, CSS, Python, Bash, SQL<br>
+        Frameworks/Tools: .NET, MERN Stack, Git, GitHub, MSSQL, Visual Studio, VS Code<br>
+        Concepts: Object-Oriented Programming, Data Structures & Algorithms, Design Patterns (Singleton, Factory,
+        Builder), Operating System.</p>
+
+        <h3>Projects</h3>
+        <ul>
+            <li><strong>SQL Management System (E-Commerce)</strong> — C#, MSSQL<br>
+            Designed a scalable backend using Singleton, Builder, and Factory patterns to manage users, products, and
+            orders efficiently.</li>
+
+            <li><strong>AeroCloud (Airport Management)</strong> — C#, Web Forms<br>
+            Developed a web application for flight scheduling, passenger check-in, and booking management with a layered
+            architecture.</li>
+
+            <li><strong>Voting Management System</strong> — C# Console Application<br>
+            Built a secure CLI system to cast and tally votes, implementing file I/O for data persistence and encapsulation
+            for security.</li>
+
+            <li><strong>Restaurant Management Website</strong> — HTML, CSS, JavaScript<br>
+            Created a responsive, user-friendly site featuring dynamic order placement and menu browsing using DOM
+            manipulation.</li>
+
+            <li><strong>File Management System</strong> — Bash Scripting<br>
+            Automated file organization and backup tasks on Linux systems through custom shell scripts.</li>
+
+            <li><strong>Shortest Path Finder</strong> — C# Desktop Application<br>
+            Implemented Dijkstra’s algorithm with a graphical interface to find shortest paths on user-defined graphs.</li>
+        </ul>
+
+        <h3>Certifications</h3>
+        <ul>
+            <li>C# Fundamentals – Microsoft Learn</li>
+            <li>Git Version Control – Coursera</li>
+            <li>Web Development Basics – freeCodeCamp</li>
+        </ul>
+
+        <h3>Additional</h3>
+        <p>Available for internship: July–September 2025<br>
+        Languages: English, Urdu</p>
+
+        <p>
+            <a class="btn-download" href="./assets/files/resume.pdf" download="Tahir_Hameed_Resume.pdf">Download Resume (PDF)</a>
+        </p>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="section-header">
+            <h2>Portfolio</h2>
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all" onclick="filterFunc('all'); setActiveFilter(this)">All</button>
+                <button class="filter-btn" data-filter="web" onclick="filterFunc('web'); setActiveFilter(this)">Web</button>
+                <button class="filter-btn" data-filter="mobile" onclick="filterFunc('mobile'); setActiveFilter(this)">Mobile</button>
+                <button class="filter-btn" data-filter="design" onclick="filterFunc('design'); setActiveFilter(this)">Design</button>
+            </div>
+        </div>
+
+        <div class="portfolio-items">
+            <article class="portfolio-item web">
+                <img src="./assets/images/SQL Managment system.png" alt="SQL Management System">
+                <h3>SQL Management System (E-Commerce)</h3>
+                <p>Designed a scalable backend using Singleton, Builder, and Factory patterns to manage users, products, and orders efficiently. Implemented data models and MSSQL stored procedures to ensure transactional integrity.</p>
+                <p class="project-meta">Tech: C# • MSSQL • Design Patterns • .NET</p>
+            </article>
+
+            <article class="portfolio-item web">
+                <img src="./assets/images/AeroCloud.png" alt="AeroCloud">
+                <h3>AeroCloud (Airport Management)</h3>
+                <p>Developed a web application for flight scheduling, passenger check-in, and booking management with a layered architecture using Web Forms and C#. Focused on reliability and modularity for operational workflows.</p>
+                <p class="project-meta">Tech: C# • Web Forms • MSSQL • Layered Architecture</p>
+            </article>
+
+            <article class="portfolio-item web">
+                <img src="./assets/images/Voting Managment system.png" alt="Voting Management System">
+                <h3>Voting Management System</h3>
+                <p>Built a secure CLI system to cast and tally votes with file-based persistence. Emphasized encapsulation and input validation to maintain integrity and prevent tampering.</p>
+                <p class="project-meta">Tech: C# • Console App • File I/O • Security</p>
+            </article>
+
+            <article class="portfolio-item web">
+                <img src="./assets/images/Voting Managment system.png" alt="Restaurant Management Website">
+                <h3>Restaurant Management Website</h3>
+                <p>Created a responsive, user-friendly site featuring dynamic order placement and menu browsing. Used DOM manipulation for real-time order updates and a simple client-side cart.</p>
+                <p class="project-meta">Tech: HTML • CSS • JavaScript • Responsive Design</p>
+            </article>
+
+            <article class="portfolio-item web">
+                <img src="./assets/images/file Managment System.png" alt="File Management System">
+                <h3>File Management System</h3>
+                <p>Automated file organization and backup tasks on Linux systems through custom Bash scripts to simplify maintenance and ensure data retention.</p>
+                <p class="project-meta">Tech: Bash • Shell Scripting • Linux</p>
+            </article>
+
+            <article class="portfolio-item web">
+                <img src="./assets/images/Shortest path finder.png" alt="Shortest Path Finder">
+                <h3>Shortest Path Finder</h3>
+                <p>Implemented Dijkstra’s algorithm with a graphical interface to find shortest paths on user-defined graphs. Focused on algorithm correctness and visualization of results.</p>
+                <p class="project-meta">Tech: C# • Desktop App • Algorithms (Dijkstra)</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Duplicate technologies section removed (logos consolidated above) -->
+
+    <section id="blog" class="blog">
+        <h2>Blog</h2>
+        <p>Links to your blog posts or articles.</p>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <h2>Testimonials</h2>
+        <div class="testimonials-slider" aria-roledescription="carousel">
+            <div class="slides">
+                <div class="slide">
+                    <blockquote>
+                        <p>Great work — helped our product launch and delivered ahead of time. Highly recommended.</p>
+                        <cite>— Aisha Khan, Product Manager</cite>
+                    </blockquote>
+                </div>
+
+                <div class="slide">
+                    <blockquote>
+                        <p>Tahir is detail-oriented and creative — transformed our UI with a clean design system.</p>
+                        <cite>— Omar Ali, CTO</cite>
+                    </blockquote>
+                </div>
+
+                <div class="slide">
+                    <blockquote>
+                        <p>Fast communication and high-quality code. Worked well with our team and processes.</p>
+                        <cite>— Sana Rizwan, Founder</cite>
+                    </blockquote>
+                </div>
+            </div>
+
+            <button class="slider-arrow prev" aria-label="Previous testimonial">‹</button>
+            <button class="slider-arrow next" aria-label="Next testimonial">›</button>
+            <div class="slider-dots" aria-hidden="true"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <div class="contact-card">
+            <div class="form-wrap">
+                <form action="https://formsubmit.co/your-email@example.com" method="POST">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="message" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+
+            <aside class="contact-info">
+                <h4>Get in touch</h4>
+                <p>Email: <a href="mailto:tahirbhi21@gmail.com">tahirbhi21@gmail.com</a></p>
+                <p>Location: Lahore, Pakistan</p>
+                <p>Or connect on <a href="https://linkedin.com/in/tahir-hameed" target="_blank" rel="noopener">LinkedIn</a> / <a href="https://github.com/TahirHameed106" target="_blank" rel="noopener">GitHub</a></p>
+            </aside>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; <span id="year">2025</span> Tahir Hameed. All rights reserved.</p>
+</footer>
+
+<!-- Testimonial modal -->
+<div id="testiModal1" class="testimonial-modal" role="dialog" aria-hidden="true">
+    <div class="testimonial-content">
+        <button class="modal-close" aria-label="Close" onclick="testimonialsModalFunc('testiModal1')">✕</button>
+        <h3>David Pual</h3>
+        <p>Full testimonial content goes here. Replace with real testimonials or delete this block.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
